@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.opencode/
+opencode.json
+patients.db
+data.json.bak
+docs/
+agents/
+skills/
+*.pptx
+.DS_Store
